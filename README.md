@@ -1,19 +1,28 @@
-## Estado del proyecto
 
-### Fase 1 - Sumativa 1: Completada
+## Entorno de desarrollo y reproducibilidad
 
-Se desarrolló el análisis exploratorio inicial del dataset Titanic,
-incluyendo:
+- Python 3.13.17
+- Visual Studio Code
+- Jupyter Notebook
+- Git y GitHub
 
-- Carga y revisión de datos.
-- Análisis de valores faltantes.
-- Estadísticas descriptivas.
-- Análisis de supervivencia por sexo y clase.
-- Transformaciones exploratorias iniciales.
-- Documentación de decisiones, supuestos y limitaciones.
-- Notebook ejecutado con resultados.
-- Informe académico complementario en PDF.
+### Instalación de dependencias
 
-Los archivos de la evaluación se encuentran en la carpeta F1.
+```bash
+python -m pip install -r requirements.txt
+```
 
-**Estado:** Entrega preparada para evaluación.
+Las versiones de las bibliotecas se encuentran especificadas
+en requirements.txt para facilitar la reproducción del análisis.
+
+### Ejecución del proyecto
+
+1. Clonar el repositorio.
+2. Instalar las dependencias.
+3. Abrir F1/F1_Sumativa_EDA_Titanic.ipynb.
+4. Seleccionar el kernel de Python.
+5. Ejecutar Restart Kernel and Run All.
+6. Verificar los resultados y guardar el notebook.
+
+El dataset original se encuentra en datos/titanic.csv
+y se conserva sin modificaciones.
