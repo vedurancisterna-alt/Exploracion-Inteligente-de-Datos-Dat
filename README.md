@@ -19,7 +19,7 @@ en requirements.txt para facilitar la reproducción del análisis.
 
 1. Clonar el repositorio.
 2. Instalar las dependencias.
-3. Abrir F1/F1_Sumativa_EDA_Titanic.ipynb.
+3. Abrir el notebook de la fase (F1/F1_Sumativa_EDA_Titanic.ipynb, F2/F2_Preparacion_Datos_Titanic.ipynb o S2/mcdi503_f23_sumativo_grupo2.ipynb).
 4. Seleccionar el kernel de Python.
 5. Ejecutar Restart Kernel and Run All.
 6. Verificar los resultados y guardar el notebook.
